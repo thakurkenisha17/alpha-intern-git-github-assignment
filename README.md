@@ -8,3 +8,5 @@ GitHub is a cloud platform used to host Git repositories.
 
 ## Author
 Kenisha Thakur
+Git helps developers collaborate efficiently.
+This line is added for git diff practice.
