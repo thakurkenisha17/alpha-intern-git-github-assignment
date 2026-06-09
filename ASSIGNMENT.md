@@ -18,7 +18,7 @@ git --version
 
 Output:
 
-(To be added)
+git version 2.54.0.windows.1
 
 ---
 
@@ -57,7 +57,10 @@ git log --oneline
 
 Output:
 
-(To be added)
+8dfd5ed (HEAD -> main) Update README
+b6773f0 Initial commit
+07e4a69 (origin/main) Add practice files
+8ce4114 (master) Initial commit
 
 ---
 
